@@ -35,3 +35,7 @@ Requires `pandas`, `numpy`, `scikit-learn`, `shap`, `matplotlib`, `jupyter`. Run
 ```
 jupyter nbconvert --to notebook --execute --inplace UFCPredictor.ipynb
 ```
+
+## License
+
+Code is released under the [MIT License](LICENSE). `ufc-master.csv` is third-party data and is not covered by that license.
